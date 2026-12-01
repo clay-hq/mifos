@@ -40,6 +40,7 @@ RUN sh -c "ng build --output-path=/dist $BUILD_ENVIRONMENT_OPTIONS"
 ### STAGE 2: Serve app with nginx ###
 ###############
 FROM $NGINX_IMAGE
+RUN apk upgrade --no-cache
 
 COPY --from=builder /dist /usr/share/nginx/html
 
