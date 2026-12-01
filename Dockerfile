@@ -2,7 +2,7 @@
 ### STAGE 1: Build app
 ###############
 ARG BUILDER_IMAGE=node:22-alpine
-ARG NGINX_IMAGE=nginx:1.27.4-alpine3.21-slim
+ARG NGINX_IMAGE=nginx:stable-alpine-slim
 
 FROM $BUILDER_IMAGE AS builder
 ARG NPM_REGISTRY_URL=https://registry.npmjs.org/
