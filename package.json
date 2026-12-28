@@ -39,7 +39,7 @@
     "@angular/platform-browser-dynamic": "20.3.35",
     "@angular/router": "20.3.35",
     "@ckeditor/ckeditor5-angular": "^12.0.0",
-    "ckeditor5": "^49.1.0",
+    "ckeditor5": "^49.3.2",
     "@fortawesome/angular-fontawesome": "^2.0.1",
     "@fortawesome/fontawesome-free": "^6.7.2",
     "@fortawesome/fontawesome-svg-core": "6.2.1",
